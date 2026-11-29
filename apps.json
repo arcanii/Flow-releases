@@ -136,7 +136,7 @@
       }
     },
     "flow-say": {
-      "version": "0.1.2",
+      "version": "0.1.3",
       "summary": "Flow-Say: say in Kokoro's voices, with the Mac's flags, and a skill for the assistant; the voice (354 MB) is fetched the first time it speaks, and it asks how to address you",
       "programs": [
         "say",
@@ -152,12 +152,12 @@
           "signed": "2026-11-23"
         },
         "macos-aarch64": {
-          "version": "0.1.2",
-          "url": "https://github.com/arcanii/Flow-releases/releases/download/flow-say-v0.1.2/flow-say-0.1.2-macos-aarch64.tar.gz",
-          "size": 16475496,
-          "sha256": "94b709baa85917868dd1c3075fdaf55766a55d8bca2493ceaf9345baecae4c85",
-          "signature": "ss9Zynh8BB11xfKD2rhGREXajwA8ajsmf6Q/CkdTG7eqmzo7T/5dRJFSf4AfTSHjljIwrFKd6N3wHBxB3DqlCw==",
-          "signed": "2026-11-23"
+          "version": "0.1.3",
+          "url": "https://github.com/arcanii/Flow-releases/releases/download/flow-say-v0.1.3/flow-say-0.1.3-macos-aarch64.tar.gz",
+          "size": 24386914,
+          "sha256": "970f02a7755aca1eaa9966273b922bf085a3a4bc2705f3ff5a0172746db2165d",
+          "signature": "FnRh8amfkI1qZd5CV4Xi4upHistVqHQjfu02TA6TSVgRHrLTZIk1UP+3WEvmC4rkL9HrKyYcqAsmnW5O/C/HBw==",
+          "signed": "2026-11-29"
         },
         "windows-x86_64": {
           "version": "0.1.2",
