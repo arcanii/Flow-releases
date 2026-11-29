@@ -20,6 +20,8 @@
   <a href="https://github.com/arcanii/Flow-releases/releases/tag/v0.1.49-macos"><b>Download for macOS</b></a> ·
   <a href="https://github.com/arcanii/Flow-releases/releases/latest"><b>Download for Windows</b></a> ·
   <a href="https://github.com/arcanii/Flow-releases/releases/tag/v0.1.49-linux"><b>Download for Linux</b></a> ·
+  <a href="#whats-new-in-0149"><b>What's new</b></a> ·
+  <a href="#requirements"><b>Requirements</b></a> ·
   <a href="https://github.com/arcanii/Flow-Terminal"><b>Source</b></a>
 </p>
 
@@ -39,6 +41,56 @@ fluid your typing stirs, and programs can draw pictures and 3D models in the
 terminal that ride the liquid like the letters around them.
 
 ![Flow with the assistant panel open](images/main.png)
+
+## What's new in 0.1.49
+
+Tabs come in groups now, on Windows, macOS and Linux.
+
+<table>
+  <tr>
+    <td><img src="images/tab-sidebar.png" alt="The tab sidebar popped out over the terminal: tabs under their groups, each saying what it's doing"></td>
+    <td><img src="images/assistant-models.webp" alt="The assistant's model list, the provider's own models below Flow's"></td>
+  </tr>
+  <tr>
+    <td>The tab sidebar, new in 0.1.49</td>
+    <td><code>/model</code> with the provider's own models, new in 0.1.48</td>
+  </tr>
+</table>
+
+- **Name your tabs.** Double-click the tab in front, or choose **Rename**
+  from its menu, and type its name in place. Tabs keep the number they
+  opened with, so closing one no longer renumbers the rest
+  ([Naming a tab](https://github.com/arcanii/Flow-Terminal/blob/master/docs/manual/terminal.md#naming-a-tab)).
+- **Groups of tabs.** Put tabs into named, colored groups, which stand
+  together in the title bar, marked in their color. A tab opened from a
+  group joins it, and Flow keeps your groups between launches
+  ([Groups of tabs](https://github.com/arcanii/Flow-Terminal/blob/master/docs/manual/terminal.md#groups-of-tabs)).
+- **The tab sidebar.** **⇧⌘S** (**Ctrl+Shift+S**) lists every tab under
+  its group, each with what it's doing: a build's progress, the command
+  running, how the last one ended (✓ or ✗), or the git branch it's on. It
+  pops out over the terminal, or stays pinned beside it
+  ([The tab sidebar](https://github.com/arcanii/Flow-Terminal/blob/master/docs/manual/terminal.md#the-tab-sidebar)).
+- **Drag them.** Drag a tab in the sidebar, or along the title bar, into a
+  group, out of one, or anywhere among the tabs. Drag a group's header to
+  move the whole group.
+- **A theme for a group.** Its tabs wear it unless they have one of their
+  own, and tabs opened from the group start in it.
+- **Closing a busy tab asks first**, so a running build isn't lost to a
+  stray click.
+
+**Lately:**
+- **0.1.48:** `/model` lists the models each provider offers, so a model
+  released today can be chosen today. Your own [themes](#themes) can wear
+  the Flow notanAmiga CLI's window frame, and
+  [3D models](#pictures-and-3d-models) draw more of glTF: brushed metal,
+  soap-bubble films, instanced forests, and files compressed with meshopt
+  or Draco.
+- **0.1.47:** Flow's source opened, under the MIT License. The assistant's
+  input became a real text box, which brings back what you sent with ↑,
+  and `/model` switches the assistant's model from its panel.
+
+Every release's notes are on the
+[releases page](https://github.com/arcanii/Flow-releases/releases).
 
 ## Why Flow
 
@@ -128,6 +180,13 @@ much the same on Windows, macOS and Linux?**
   - on the Mac and Linux, zsh and bash.
 
   Any tab splits into panes.
+- **[Tabs in groups](https://github.com/arcanii/Flow-Terminal/blob/master/docs/manual/terminal.md#groups-of-tabs),** named,
+  colored, and wearing a theme of their own if you like, in a
+  [sidebar](https://github.com/arcanii/Flow-Terminal/blob/master/docs/manual/terminal.md#the-tab-sidebar) that pops out or
+  stays pinned beside the terminal. It says what each tab is doing at a
+  glance (a build's progress, the command running, how the last one
+  ended, the git branch), and tabs drag into groups and out, there or in
+  the title bar.
 - **One Flow on all three systems,** as far as each one allows: the same
   features, settings and config file, with `Ctrl+Shift` where the Mac
   has `⌘`.
@@ -352,12 +411,22 @@ listens only where you alone can reach it, never on the network.
     <td>The command history, found by any words</td>
     <td>Find in the scrollback, words or a pattern</td>
   </tr>
+  <tr>
+    <td><img src="images/tab-sidebar-pinned.png" alt="The tab sidebar pinned beside a split tab, two groups in it"></td>
+    <td><img src="images/tab-card.webp" alt="A tab's card: its programs, memory, CPU, scrollback, pictures and GPU"></td>
+  </tr>
+  <tr>
+    <td>Tabs in groups, the sidebar pinned beside the terminal</td>
+    <td>Rest the pointer on a tab to see what it uses</td>
+  </tr>
 </table>
 
 Each tab runs the shell you pick, in a theme of its own if you like, and
 splits into panes that each keep their own. Flow keeps the commands you run,
 whatever the shell, with the folder each ran in and how it ended, and finds
-them again by any words in them. It reopens your tabs where you left them,
+them again by any words in them. Tabs take names and go into colored groups,
+each wearing a theme if you like, and the tab sidebar (**⇧⌘S**,
+**Ctrl+Shift+S**) lists them all with what each is doing. It reopens your tabs where you left them,
 and links that programs write, or plain addresses in the text, open with a
 ⌘-click (Ctrl+click).
 
@@ -523,14 +592,57 @@ Classic, Arcade, Phosphor or Television) or save your own.
   </tr>
 </table>
 
+## Requirements
+
+### Windows
+
+- **System:** Windows 10 or 11, 64-bit (x64). On Windows 11 on Arm, the
+  same build runs through Windows' x64 emulation.
+- **Graphics:** a GPU with Direct3D 12. Without one, as in some virtual
+  machines, Windows draws Flow on the CPU, which is slower.
+- **Shells:** cmd and PowerShell, which come with Windows; bash from Git
+  Bash, MSYS2 or WSL, or the BusyBox that comes with Flow.
+- **The assistant's key** stays in Windows' Credential Manager.
+- **Tested on** Windows 11, on x64 and on Arm.
+
+### macOS
+
+- **System:** macOS 11 (Big Sur) or later.
+- **Processor:** Apple silicon (M1 or later). There's no build for Intel
+  Macs yet.
+- **Graphics:** Metal, which every Mac on macOS 11 has.
+- **Shells:** zsh and bash, which come with macOS (Homebrew's bash where
+  it's installed).
+- **The assistant's key** stays in the Keychain.
+- **Tested on** macOS 27.
+
+### Linux
+
+- **System:** x86-64, with glibc 2.31 or newer: Ubuntu 20.04, Debian 11,
+  or anything since. Wayland or X11. There's no Arm64 release yet; Flow
+  [builds from its source](https://github.com/arcanii/Flow-Terminal/blob/master/docs/development.md#linux-release)
+  on Arm64.
+- **Graphics:** Vulkan, with Mesa's drivers or NVIDIA's. Where there's
+  only OpenGL, as in some virtual machines, Flow draws with that and its
+  glass is opaque; without a GPU, Mesa's lavapipe draws it on the CPU.
+- **Sound:** ALSA's library (`libasound2`, which desktops have), which
+  carries it on to PipeWire or PulseAudio. Without it Flow is silent.
+- **Shells:** zsh and bash; `/bin/sh` where there's neither.
+- **The assistant's key** stays in the Secret Service: GNOME Keyring or
+  KWallet.
+- **By desktop:** the blur behind the glass shows on KDE Plasma, and the
+  drop-down hotkey and Always on top need an X11 session.
+- **Tested on** Ubuntu 26.04 with GNOME, on Wayland.
+
 ## Download
+
+[Requirements](#requirements) says what each system needs.
 
 ### macOS
 
 Get **Flow-&lt;version&gt;-macos.dmg** from the
 [macOS release](https://github.com/arcanii/Flow-releases/releases/tag/v0.1.49-macos),
-open it, and drag Flow to Applications. It runs on Macs with Apple silicon and
-macOS 11 or later.
+open it, and drag Flow to Applications.
 
 - Flow for macOS is signed and notarized, so it opens without a warning.
 - It updates itself. Flow asks once whether to check automatically, and
@@ -541,8 +653,7 @@ macOS 11 or later.
 
 Get **Flow-&lt;version&gt;-setup.exe** from the
 [latest release](https://github.com/arcanii/Flow-releases/releases/latest) and
-run it. It runs on Windows 10 and 11, x64 (and on Arm through Windows' x64
-emulation).
+run it.
 
 - The installer isn't code-signed yet, so SmartScreen may say "Windows
   protected your PC". Choose **More info → Run anyway**.
@@ -554,9 +665,7 @@ emulation).
 
 ### Linux
 
-From the [Linux release](https://github.com/arcanii/Flow-releases/releases/tag/v0.1.49-linux),
-for x86-64 Linux with glibc 2.31 or newer (Ubuntu 20.04, Debian 11 and
-everything since), on Wayland or X11, with a Vulkan driver:
+From the [Linux release](https://github.com/arcanii/Flow-releases/releases/tag/v0.1.49-linux):
 
 - **Ubuntu, Debian and others with apt:** get
   **Flow-&lt;version&gt;-linux-amd64.deb** and run
