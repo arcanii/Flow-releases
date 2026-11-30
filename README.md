@@ -643,9 +643,13 @@ Classic, Arcade, Phosphor or Television) or save your own.
 Get **Flow-&lt;version&gt;-macos.dmg** from the
 [macOS release](https://github.com/arcanii/Flow-releases/releases/tag/v0.1.50-macos),
 open it, and drag Flow to Applications. Or install it with
-[Homebrew](https://brew.sh), from Flow's own tap:
+[Homebrew](https://brew.sh), from Flow's own tap, which Homebrew asks
+you to tap and whose cask it asks you to trust, since it isn't one of
+Homebrew's own:
 
 ```bash
+brew tap arcanii/flow
+brew trust --cask arcanii/flow/flow-terminal
 brew install --cask arcanii/flow/flow-terminal
 ```
 
