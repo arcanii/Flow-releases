@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/arcanii/Flow-releases/releases/tag/v0.1.49-macos"><b>Download for macOS</b></a> ·
+  <a href="https://github.com/arcanii/Flow-releases/releases/tag/v0.1.50-macos"><b>Download for macOS</b></a> ·
   <a href="https://github.com/arcanii/Flow-releases/releases/latest"><b>Download for Windows</b></a> ·
   <a href="https://github.com/arcanii/Flow-releases/releases/tag/v0.1.49-linux"><b>Download for Linux</b></a> ·
   <a href="#whats-new-in-0149"><b>What's new</b></a> ·
@@ -608,8 +608,8 @@ Classic, Arcade, Phosphor or Television) or save your own.
 ### macOS
 
 - **System:** macOS 11 (Big Sur) or later.
-- **Processor:** Apple silicon (M1 or later). There's no build for Intel
-  Macs yet.
+- **Processor:** Apple silicon (M1 or later). Intel Macs aren't
+  supported.
 - **Graphics:** Metal, which every Mac on macOS 11 has.
 - **Shells:** zsh and bash, which come with macOS (Homebrew's bash where
   it's installed).
@@ -641,12 +641,19 @@ Classic, Arcade, Phosphor or Television) or save your own.
 ### macOS
 
 Get **Flow-&lt;version&gt;-macos.dmg** from the
-[macOS release](https://github.com/arcanii/Flow-releases/releases/tag/v0.1.49-macos),
-open it, and drag Flow to Applications.
+[macOS release](https://github.com/arcanii/Flow-releases/releases/tag/v0.1.50-macos),
+open it, and drag Flow to Applications. Or install it with
+[Homebrew](https://brew.sh), from Flow's own tap:
+
+```bash
+brew install --cask arcanii/flow/flow-terminal
+```
 
 - Flow for macOS is signed and notarized, so it opens without a warning.
 - It updates itself. Flow asks once whether to check automatically, and
-  **Flow → Check for Updates…** checks on demand.
+  **Flow → Check for Updates…** checks on demand. Installed with
+  Homebrew, it still does, so `brew upgrade` leaves it alone unless
+  asked with `--greedy`.
 - `SHA256SUMS-macos.txt` in each macOS release lists the checksum.
 
 ### Windows
