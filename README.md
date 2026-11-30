@@ -19,7 +19,7 @@
 <p align="center">
   <a href="https://github.com/arcanii/Flow-releases/releases/tag/v0.1.50-macos"><b>Download for macOS</b></a> ·
   <a href="https://github.com/arcanii/Flow-releases/releases/latest"><b>Download for Windows</b></a> ·
-  <a href="https://github.com/arcanii/Flow-releases/releases/tag/v0.1.49-linux"><b>Download for Linux</b></a> ·
+  <a href="https://github.com/arcanii/Flow-releases/releases/tag/v0.1.50-linux"><b>Download for Linux</b></a> ·
   <a href="#whats-new-in-0149"><b>What's new</b></a> ·
   <a href="#requirements"><b>Requirements</b></a> ·
   <a href="https://github.com/arcanii/Flow-Terminal"><b>Source</b></a>
@@ -676,7 +676,7 @@ run it.
 
 ### Linux
 
-From the [Linux release](https://github.com/arcanii/Flow-releases/releases/tag/v0.1.49-linux):
+From the [Linux release](https://github.com/arcanii/Flow-releases/releases/tag/v0.1.50-linux):
 
 - **Ubuntu, Debian and others with apt:** get
   **Flow-&lt;version&gt;-linux-amd64.deb** and run

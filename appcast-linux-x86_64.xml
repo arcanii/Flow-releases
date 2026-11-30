@@ -6,20 +6,20 @@
     <description>Most recent updates to Flow for Linux on x86_64</description>
     <language>en</language>
     <item>
-      <title>Version 0.1.49</title>
-      <sparkle:releaseNotesLink>https://github.com/arcanii/Flow-releases/releases/tag/v0.1.49-linux</sparkle:releaseNotesLink>
-      <pubDate>Sat, 28 Nov 2026 07:28:21 +0000</pubDate>
-      <enclosure url="https://github.com/arcanii/Flow-releases/releases/download/v0.1.49-linux/Flow-0.1.49-linux-x86_64.tar.gz"
-                 sparkle:version="2044"
-                 sparkle:shortVersionString="0.1.49"
-                 sparkle:edSignature="t4BGNq/sN54RxFIAloPMridrj7Ecgd1cOesz4IkNaStTXY/2/XhQz/54gvvZhgcuUx9TczX/tTlYC4D4XaBDDw=="
-                 length="19849528"
+      <title>Version 0.1.50</title>
+      <sparkle:releaseNotesLink>https://github.com/arcanii/Flow-releases/releases/tag/v0.1.50-linux</sparkle:releaseNotesLink>
+      <pubDate>Mon, 30 Nov 2026 03:26:55 +0000</pubDate>
+      <enclosure url="https://github.com/arcanii/Flow-releases/releases/download/v0.1.50-linux/Flow-0.1.50-linux-x86_64.tar.gz"
+                 sparkle:version="2060"
+                 sparkle:shortVersionString="0.1.50"
+                 sparkle:edSignature="brLNEq0Lku78XnIxL5FJqrZg2MjXDFg3QHohkfIg0qbby6dXfLLQk+ZTcNT7ZXGH8ELbZCgmMqWpsrU6uUvlBA=="
+                 length="19866802"
                  type="application/gzip"/>
-      <enclosure url="https://github.com/arcanii/Flow-releases/releases/download/v0.1.49-linux/Flow-0.1.49-linux-amd64.deb"
-                 sparkle:version="2044"
-                 sparkle:shortVersionString="0.1.49"
-                 sparkle:edSignature="v6tVqFr27GIvhsr7xkKNqyIQ1bvuyV1Gl52T81VuKtJVJvnlKUx4UhK7WIxlQNq7MhiV88kb6VAqqUC7i9AHAg=="
-                 length="13647800"
+      <enclosure url="https://github.com/arcanii/Flow-releases/releases/download/v0.1.50-linux/Flow-0.1.50-linux-amd64.deb"
+                 sparkle:version="2060"
+                 sparkle:shortVersionString="0.1.50"
+                 sparkle:edSignature="8xs6qt6pUZvlHhl3ji1t+RQS4sizrnOVN/y+Zwyijx/+am36tdtUJq3EtJ2J7MayIfADrFscyKEWACtFRbpaAw=="
+                 length="13657664"
                  type="application/vnd.debian.binary-package"/>
     </item>
   </channel>
