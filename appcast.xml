@@ -6,14 +6,14 @@
     <description>Most recent updates to Flow for Windows</description>
     <language>en</language>
     <item>
-      <title>Version 0.1.50.2060</title>
-      <sparkle:releaseNotesLink>https://github.com/arcanii/Flow-releases/releases/tag/v0.1.50</sparkle:releaseNotesLink>
-      <pubDate>Mon, 30 Nov 2026 03:19:35 +0000</pubDate>
-      <enclosure url="https://github.com/arcanii/Flow-releases/releases/download/v0.1.50/Flow-0.1.50-setup.exe"
-                 sparkle:version="0.1.50.2060"
-                 sparkle:shortVersionString="0.1.50"
-                 sparkle:edSignature="hoaYuUaaqLBh50YBbL/N1Sdtsx6irYuqQk6vBjZpfmoeRFie6BGIKuXoup1fRv0zOxabexttpmT4u4AwKYJ0Dw=="
-                 length="15285809"
+      <title>Version 0.1.51.2070</title>
+      <sparkle:releaseNotesLink>https://github.com/arcanii/Flow-releases/releases/tag/v0.1.51</sparkle:releaseNotesLink>
+      <pubDate>Fri, 04 Dec 2026 10:34:55 +0000</pubDate>
+      <enclosure url="https://github.com/arcanii/Flow-releases/releases/download/v0.1.51/Flow-0.1.51-setup.exe"
+                 sparkle:version="0.1.51.2070"
+                 sparkle:shortVersionString="0.1.51"
+                 sparkle:edSignature="yPYpojypf2G6pEKWrsnTRtSJIQju+ymYn9W//wFEae+xbxD7vJX0c+sK951t3+K/raYnbl2Dys3E8PVMHcH+DA=="
+                 length="15330485"
                  type="application/octet-stream"/>
     </item>
   </channel>
