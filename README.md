@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/arcanii/Flow-releases/releases/tag/v0.1.50-macos"><b>Download for macOS</b></a> ·
+  <a href="https://github.com/arcanii/Flow-releases/releases/tag/v0.1.51-macos"><b>Download for macOS</b></a> ·
   <a href="https://github.com/arcanii/Flow-releases/releases/latest"><b>Download for Windows</b></a> ·
   <a href="https://github.com/arcanii/Flow-releases/releases/tag/v0.1.50-linux"><b>Download for Linux</b></a> ·
   <a href="#whats-new-in-0150"><b>What's new</b></a> ·
@@ -644,7 +644,7 @@ Classic, Arcade, Phosphor or Television) or save your own.
 ### macOS
 
 Get **Flow-&lt;version&gt;-macos.dmg** from the
-[macOS release](https://github.com/arcanii/Flow-releases/releases/tag/v0.1.50-macos),
+[macOS release](https://github.com/arcanii/Flow-releases/releases/tag/v0.1.51-macos),
 open it, and drag Flow to Applications. Or install it with
 [Homebrew](https://brew.sh), from Flow's own tap, which Homebrew asks
 you to tap and whose cask it asks you to trust, since it isn't one of
