@@ -339,6 +339,22 @@
         }
       }
     },
+    "flow-rabbitears": {
+      "version": "0.1.0",
+      "summary": "Skills for Flow's assistant to drive RabbitEars, the IPTV player, on the Mac and Windows through its MCP server: finding and playing channels, the TV guide, split screen and picture-in-picture, and recordings",
+      "programs": [],
+      "downloads": {
+        "any": {
+          "version": "0.1.0",
+          "url": "https://github.com/arcanii/Flow-releases/releases/download/flow-rabbitears-v0.1.0/flow-rabbitears-0.1.0.tar.gz",
+          "size": 6066,
+          "sha256": "0b5f269ec8f4e709da2ea4d0eb882c53115b232418c33fc4327ffa962f893509",
+          "signature": "kRC0h9JD45ohRA8ePr9ggz8Iq6lGUyhgVGcPO0bGxQZhJi/lR7IULi7EFThSPW02hFmj7TZPsti4h/INyJCSBg==",
+          "flow": "0.1.43",
+          "signed": "2026-12-13"
+        }
+      }
+    },
     "flow-skills": {
       "version": "0.1.0",
       "summary": "Flow's own skills for the assistant: theme packages, Flow's SDK, flowapp and flow-settings",
