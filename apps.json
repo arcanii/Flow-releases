@@ -35,18 +35,18 @@
       }
     },
     "flow-listen": {
-      "version": "0.1.0",
+      "version": "0.1.1",
       "summary": "Flow-Listen: hears you for Flow's assistant, and writes a video's subtitles, on this computer; Whisper's model (574 MB) is fetched the first time it's needed.",
       "programs": [
         "flow-listen"
       ],
       "downloads": {
         "macos-aarch64": {
-          "version": "0.1.0",
-          "url": "https://github.com/arcanii/Flow-releases/releases/download/flow-listen-v0.1.0/flow-listen-0.1.0-macos-aarch64.tar.gz",
-          "size": 4175625,
-          "sha256": "dba43790d5980a7e7bd9156e3f218c5888223ee877b4df3f8a13435fecc74510",
-          "signature": "gavtN+ax2z8h+s7UO8SHEuE7wOqv7S2n4W777mmP5FywB2L6mth5WRO7nXEf2k46ks99JjnkdPDUqz6LLlkSBg==",
+          "version": "0.1.1",
+          "url": "https://github.com/arcanii/Flow-releases/releases/download/flow-listen-v0.1.1/flow-listen-0.1.1-macos-aarch64.tar.gz",
+          "size": 11227357,
+          "sha256": "e32983d5188080da2a38f5de85a5d4059b4c3c0326b8c97d83834cf5e1d86e53",
+          "signature": "9gVm1ImrJB/WoY2fVisskVCnF8Dn8krr1FkBfHiNvX+o2FABe8T0B1X1jhBNu/h+Tslbd0sdsqYNK8S5YS6aDQ==",
           "signed": "2026-12-19"
         }
       }
