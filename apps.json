@@ -34,6 +34,23 @@
         }
       }
     },
+    "flow-listen": {
+      "version": "0.1.0",
+      "summary": "Flow-Listen: hears you for Flow's assistant, and writes a video's subtitles, on this computer; Whisper's model (574 MB) is fetched the first time it's needed.",
+      "programs": [
+        "flow-listen"
+      ],
+      "downloads": {
+        "macos-aarch64": {
+          "version": "0.1.0",
+          "url": "https://github.com/arcanii/Flow-releases/releases/download/flow-listen-v0.1.0/flow-listen-0.1.0-macos-aarch64.tar.gz",
+          "size": 4175625,
+          "sha256": "dba43790d5980a7e7bd9156e3f218c5888223ee877b4df3f8a13435fecc74510",
+          "signature": "gavtN+ax2z8h+s7UO8SHEuE7wOqv7S2n4W777mmP5FywB2L6mth5WRO7nXEf2k46ks99JjnkdPDUqz6LLlkSBg==",
+          "signed": "2026-12-19"
+        }
+      }
+    },
     "flow-mines": {
       "version": "0.1.6",
       "summary": "Flow Mines: the mine-finding puzzle, drawn in text over Flow's liquid",
