@@ -6,15 +6,15 @@
     <description>Most recent updates to Flow for macOS</description>
     <language>en</language>
     <item>
-      <title>Version 0.1.51</title>
-      <sparkle:releaseNotesLink>https://github.com/arcanii/Flow-releases/releases/tag/v0.1.51-macos</sparkle:releaseNotesLink>
-      <pubDate>Fri, 04 Dec 2026 07:49:50 +0000</pubDate>
+      <title>Version 0.1.52</title>
+      <sparkle:releaseNotesLink>https://github.com/arcanii/Flow-releases/releases/tag/v0.1.52-macos</sparkle:releaseNotesLink>
+      <pubDate>Sat, 19 Dec 2026 12:52:42 +0000</pubDate>
       <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/arcanii/Flow-releases/releases/download/v0.1.51-macos/Flow-0.1.51-macos.dmg"
-                 sparkle:version="2068"
-                 sparkle:shortVersionString="0.1.51"
-                 sparkle:edSignature="iR5f18Xoy6NOGYw7AGVz8WLXw29Z6R2myk1tQcNoCz9uxPRK/V9fA3jTRV1WYJ/wUUG5XvkANiAYPFilsmJqDQ=="
-                 length="21780353"
+      <enclosure url="https://github.com/arcanii/Flow-releases/releases/download/v0.1.52-macos/Flow-0.1.52-macos.dmg"
+                 sparkle:version="2086"
+                 sparkle:shortVersionString="0.1.52"
+                 sparkle:edSignature="5/fOTeNp5F49D85bTC0mLq5sCCbW5KsDou41puCcKaUtIwpp8F/0v/6hNo/gRahm84ICMPqlOygqdwWR/fcaBA=="
+                 length="21964136"
                  type="application/octet-stream"/>
     </item>
   </channel>
