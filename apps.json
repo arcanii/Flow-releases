@@ -185,12 +185,12 @@
           "signed": "2026-12-20"
         },
         "windows-x86_64": {
-          "version": "0.1.4",
-          "url": "https://github.com/arcanii/Flow-releases/releases/download/flow-say-v0.1.4/flow-say-0.1.4-windows-x86_64.tar.gz",
-          "size": 18820253,
-          "sha256": "98dcddee2a2ed0968008450d72a18568e931580a612d2102f71ab0501205b771",
-          "signature": "x9noBr37lhFEjAH+QJBtMlfGAtT9U2kNJSFgS932qRfTKTw4DLnRg7HVTbkifDHfeJ4HCPXROVJlUQKFl6G/CQ==",
-          "signed": "2026-12-02"
+          "version": "0.1.5",
+          "url": "https://github.com/arcanii/Flow-releases/releases/download/flow-say-v0.1.5/flow-say-0.1.5-windows-x86_64.tar.gz",
+          "size": 20657856,
+          "sha256": "d29e4eaddb88dc6d9cc4661f769615cf99aaa727966cc4589f3468dac669566d",
+          "signature": "big8BZ282xRaUbJtMyoTcUx2UBr+66J7Bsb1xCQXKVTYwpHUFutlBbOFturFNDIn6RHYggWoX5sP4ytDsfTYCQ==",
+          "signed": "2026-12-20"
         }
       }
     },
