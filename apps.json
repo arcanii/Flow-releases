@@ -177,12 +177,12 @@
           "signed": "2026-12-06"
         },
         "macos-aarch64": {
-          "version": "0.1.4",
-          "url": "https://github.com/arcanii/Flow-releases/releases/download/flow-say-v0.1.4/flow-say-0.1.4-macos-aarch64.tar.gz",
-          "size": 24404875,
-          "sha256": "2d864d09484360fed26a34193e49d366cfa6ea6c04ea375762c304525fcf5486",
-          "signature": "wUI1u4QfzRk6wbCWE6xZR1pWg1ZdT5ymNv3AKFdXeUV3QlnVPlY4zeYcSg/aK9AwCzV+N9wYJ9tu4iWQaLX6DA==",
-          "signed": "2026-12-01"
+          "version": "0.1.5",
+          "url": "https://github.com/arcanii/Flow-releases/releases/download/flow-say-v0.1.5/flow-say-0.1.5-macos-aarch64.tar.gz",
+          "size": 26242268,
+          "sha256": "54187edb6e1f8b637eb169ad1e130a106313cc8505e3b76ef3854c7816a7404c",
+          "signature": "a6DAUmSnzL8jStCXdkY7ivgz8fUAuphpRn52Bu0AE1kFICzaweCct8hXO8KAnWcIWhoctUYyi4/VmIVZKx5NDg==",
+          "signed": "2026-12-20"
         },
         "windows-x86_64": {
           "version": "0.1.4",
