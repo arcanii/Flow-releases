@@ -48,6 +48,14 @@
           "sha256": "e32983d5188080da2a38f5de85a5d4059b4c3c0326b8c97d83834cf5e1d86e53",
           "signature": "9gVm1ImrJB/WoY2fVisskVCnF8Dn8krr1FkBfHiNvX+o2FABe8T0B1X1jhBNu/h+Tslbd0sdsqYNK8S5YS6aDQ==",
           "signed": "2026-12-19"
+        },
+        "windows-x86_64": {
+          "version": "0.1.1",
+          "url": "https://github.com/arcanii/Flow-releases/releases/download/flow-listen-v0.1.1/flow-listen-0.1.1-windows-x86_64.tar.gz",
+          "size": 10699722,
+          "sha256": "49881da8edc2b0cc315f1e904704e47925c709496148dd95151676db5522a077",
+          "signature": "DXYbxegaO34xSrvelEYu65w+Adg0lQDE/Wvt0e8+x10yLeDRXNeEDSTCogXRpy8RMa+Y2vjfhHubuuUIE6KODg==",
+          "signed": "2026-12-20"
         }
       }
     },
