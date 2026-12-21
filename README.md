@@ -20,7 +20,7 @@
   <a href="https://github.com/arcanii/Flow-releases/releases/tag/v0.1.52.3-macos"><b>Download for macOS</b></a> ·
   <a href="https://github.com/arcanii/Flow-releases/releases/latest"><b>Download for Windows</b></a> ·
   <a href="https://github.com/arcanii/Flow-releases/releases/tag/v0.1.51-linux"><b>Download for Linux</b></a> ·
-  <a href="#whats-new-in-0150"><b>What's new</b></a> ·
+  <a href="#whats-new-in-0151"><b>What's new</b></a> ·
   <a href="#requirements"><b>Requirements</b></a> ·
   <a href="https://github.com/arcanii/Flow-Terminal"><b>Source</b></a>
 </p>
@@ -42,40 +42,52 @@ terminal that ride the liquid like the letters around them.
 
 ![Flow with the assistant panel open](images/main.png)
 
-## What's new in 0.1.50
+## What's new in 0.1.51
 
-A taller assistant when you want one, and where each tab's server
-listens, on Windows, macOS and Linux.
+Flow can have several windows now, and a tab dragged out of one opens in
+a window of its own, still running, on Windows, macOS and Linux.
 
 <table>
   <tr>
-    <td><img src="images/panel-height.webp" alt="The assistant's panel dragged taller, its conversation filling most of the window"></td>
-    <td><img src="images/tab-sidebar.png" alt="The tab sidebar: tabs under their groups, a server's tab saying where it listens"></td>
+    <td><img src="images/tear-out.webp" alt="Two Flow windows side by side, a tab on its way from the first into the second"></td>
   </tr>
   <tr>
-    <td>The assistant's panel, dragged taller</td>
-    <td>A server's address on its tab's line in the tab sidebar</td>
+    <td>A tab dragged from one window into another's tabs, a line showing where it lands</td>
   </tr>
 </table>
 
-- **Resize the assistant's panel.** Drag its top edge, just above
-  **✦ Flow AI**, to make it taller or shorter, from a fifth of the window
-  to four fifths; the terminal follows as you drag. A double click there
-  puts it back to 42%, and Settings' **Assistant's panel**, under
-  General, sets it too
-  ([The assistant](https://github.com/arcanii/Flow-Terminal/blob/master/docs/manual/assistant.md)).
-- **A server's address in the tab sidebar.** Where a program in a tab
-  listens on a port, its line says where: `npm run dev · localhost:5173`
-  while it runs, or `localhost:5173` alone for a server left running in
-  the background, the lowest port first and how many more after it. The
-  tab's menu has **Open localhost:5173**, which opens it in your browser
-  ([The tab sidebar](https://github.com/arcanii/Flow-Terminal/blob/master/docs/manual/terminal.md#the-tab-sidebar)).
-- **Homebrew, on the Mac.** Flow has a tap of its own:
-  `brew tap arcanii/flow`, `brew trust --cask arcanii/flow/flow-terminal`,
-  then `brew install --cask arcanii/flow/flow-terminal`
-  ([Download for macOS](#macos-1)).
+- **Tear a tab out into its own window.** Drag a tab's pill, its row in
+  the tab sidebar, or a group's header well past the window's edge and
+  let go: it opens in a window of its own, as big as the window it left,
+  with whatever runs in it still running. A group goes whole, still a
+  group
+  ([Windows](https://github.com/arcanii/Flow-Terminal/blob/master/docs/manual/terminal.md#windows)).
+- **Drop it into another window.** Drag a tab over another Flow window's
+  title bar, or its sidebar where it's pinned, and let go: it joins that
+  window's tabs. A window left with no tabs closes.
+- **New Window and Move Tab to New Window.** **⌘N** (**Ctrl+Shift+N**)
+  opens another window, with a new tab in the same folder.
+  **Move Tab to New Window**, in the command palette and a tab's **…**,
+  moves the tab in front into a window of its own.
+- **Every window comes back.** Quitting keeps each window's tabs, size and
+  place, and the next start opens them all again. Closing a window with
+  something running asks first, as closing a tab does.
+- Each window has its own tabs, groups and tab sidebar. The assistant's
+  conversation is shared: its panel opens in any window, and its commands
+  go to the window in front. On Wayland, which lets no program place its
+  windows, a tab torn out opens where your desktop puts it.
+- **Fixed on Windows:** closing a tab no longer leaves its console
+  running in the background until Flow quits.
 
 **Lately:**
+- **0.1.50:** drag the
+  [assistant's panel](https://github.com/arcanii/Flow-Terminal/blob/master/docs/manual/assistant.md)
+  taller or shorter by its top edge. Where a program in a tab listens on
+  a port, its line in the
+  [tab sidebar](https://github.com/arcanii/Flow-Terminal/blob/master/docs/manual/terminal.md#the-tab-sidebar)
+  says where (`localhost:5173`), and the tab's menu opens it. On the
+  Mac, Flow installs with Homebrew from a tap of its own
+  ([Download for macOS](#macos-1)).
 - **0.1.49:** tabs in groups. Name your tabs in place, put them into
   named, colored groups that stand together in the title bar, and see
   them all in a [sidebar](https://github.com/arcanii/Flow-Terminal/blob/master/docs/manual/terminal.md#the-tab-sidebar)
@@ -84,12 +96,6 @@ listens, on Windows, macOS and Linux.
   one ended, the git branch. Drag tabs into groups and out, in the
   sidebar or the title bar, and give a group a theme of its own
   ([Groups of tabs](https://github.com/arcanii/Flow-Terminal/blob/master/docs/manual/terminal.md#groups-of-tabs)).
-- **0.1.48:** `/model` lists the models each provider offers, so a model
-  released today can be chosen today. Your own [themes](#themes) can wear
-  the Flow notanAmiga CLI's window frame, and
-  [3D models](#pictures-and-3d-models) draw more of glTF: brushed metal,
-  soap-bubble films, instanced forests, and files compressed with meshopt
-  or Draco.
 
 Every release's notes are on the
 [releases page](https://github.com/arcanii/Flow-releases/releases).
@@ -188,7 +194,9 @@ much the same on Windows, macOS and Linux?**
   stays pinned beside the terminal. It says what each tab is doing at a
   glance (a build's progress, the command running, where a server
   listens, how the last one ended, the git branch), and tabs drag into
-  groups and out, there or in the title bar.
+  groups and out, there or in the title bar. Drag one out of the window
+  and it opens in a [window of its own](https://github.com/arcanii/Flow-Terminal/blob/master/docs/manual/terminal.md#windows),
+  still running, or into another Flow window's tabs.
 - **One Flow on all three systems,** as far as each one allows: the same
   features, settings and config file, with `Ctrl+Shift` where the Mac
   has `⌘`.
@@ -429,9 +437,10 @@ whatever the shell, with the folder each ran in and how it ended, and finds
 them again by any words in them. Tabs take names and go into colored groups,
 each wearing a theme if you like, and the tab sidebar (**⇧⌘S**,
 **Ctrl+Shift+S**) lists them all with what each is doing and where a
-server listens. It reopens your tabs where you left them,
-and links that programs write, or plain addresses in the text, open with a
-⌘-click (Ctrl+click).
+server listens. Drag a tab out of the window and it opens in a window of
+its own, still running. It reopens your windows and their tabs where you
+left them, and links that programs write, or plain addresses in the text,
+open with a ⌘-click (Ctrl+click).
 
 ### Pictures and 3D models
 
