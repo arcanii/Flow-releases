@@ -35,7 +35,7 @@
       }
     },
     "flow-listen": {
-      "version": "0.1.1",
+      "version": "0.1.2",
       "summary": "Flow-Listen: hears you for Flow's assistant, and writes a video's subtitles, on this computer; Whisper's model (574 MB) is fetched the first time it's needed.",
       "programs": [
         "flow-listen"
@@ -50,12 +50,12 @@
           "signed": "2026-12-19"
         },
         "windows-x86_64": {
-          "version": "0.1.1",
-          "url": "https://github.com/arcanii/Flow-releases/releases/download/flow-listen-v0.1.1/flow-listen-0.1.1-windows-x86_64.tar.gz",
-          "size": 10699722,
-          "sha256": "49881da8edc2b0cc315f1e904704e47925c709496148dd95151676db5522a077",
-          "signature": "DXYbxegaO34xSrvelEYu65w+Adg0lQDE/Wvt0e8+x10yLeDRXNeEDSTCogXRpy8RMa+Y2vjfhHubuuUIE6KODg==",
-          "signed": "2026-12-20"
+          "version": "0.1.2",
+          "url": "https://github.com/arcanii/Flow-releases/releases/download/flow-listen-v0.1.2/flow-listen-0.1.2-windows-x86_64.tar.gz",
+          "size": 10700757,
+          "sha256": "8b719db238c65118041fe38777d0eb29644d812316840da876ac1a06550565e9",
+          "signature": "mSgPSiZ2aKMGUfi5KsGOOnEOF6dmiCUpcohh/XY/rVG203e2Me4nHxoL+xZZy6lgkHTHTlCsR4vjBGWcSWEADw==",
+          "signed": "2026-12-24"
         }
       }
     },
